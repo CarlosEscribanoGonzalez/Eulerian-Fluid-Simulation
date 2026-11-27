@@ -1,3 +1,7 @@
+## Project Information
+* **Creation date**: March 29, 2026
+* **Context:** Master's Degree Project
+
 ## Overview
 Implementation of a 2D eulerian fluid simulator that solves the incompressible **Navier-Stokes equations** on a staggered (MAC) grid, written in C++. Each time step handles the terms of the equations one at a time: advection, external forces, viscosity and a pressure projection that makes the fluid incompressible. Colored ink is advected along the fluid to visualize the flow. The domain is fixed and solid on all four sides.
 
@@ -18,22 +22,24 @@ Implementation of a 2D eulerian fluid simulator that solves the incompressible *
  <img width="300" height="300" alt="Simulation_wind" src="https://github.com/user-attachments/assets/eaf922c6-1d47-46e7-bb58-54454c758928" />
 </p>
 
-## Configurable parameters
+### Configurable parameters
 Gravity, fluid density, viscosity, time step, wind and the grid dimensions (number of cells per axis) can be changed in `Scene.cpp`. Trying different resolutions shows how the cell size affects both the look of the simulation and the computation time.
 
-## Controls
-* **S:** pause / resume the simulation
-* **G:** show the underlying grid
-* **ESC:** exit
+## Technologies 
+* C++
+* Preconditioned Conjugate Gradient (PCG) Solver
 
-## Authorship
-I only developed the simulation steps in `Simulation.cpp`: emission, advection, volume forces, viscosity and pressure projection. The rest of the project (simulation framework, grid and array classes, sparse matrix and PCG solver, rendering and build files) was provided by the professor and is included only so the project can run.
+## Requirements
+* CMake
 
 ## Usage
 * Run `gen_prj.cmd`
 * Enter the `build` folder and open the generated `.sln` in Visual Studio
 * Build and run the project
-
-## Requirements
-* Visual Studio
-* CMake
+* Controls:
+  * **S:** pause / resume the simulation
+  * **G:** show the underlying grid
+  * **ESC:** exit
+ 
+## Disclaimer
+I only developed the simulation steps in `Simulation.cpp`: emission, advection, volume forces, viscosity and pressure projection. The rest of the project (simulation framework, grid and array classes, sparse matrix and PCG solver, rendering and build files) was provided by the professor and is included only so the project can run.
