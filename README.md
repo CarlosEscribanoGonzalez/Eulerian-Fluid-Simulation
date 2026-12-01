@@ -1,6 +1,6 @@
 ## Project Information
 * **Creation date**: March 29, 2026
-* **Context:** Master's Degree Project
+* **Context**: Master's Degree Project
 
 ## Overview
 Implementation of a 2D eulerian fluid simulator that solves the incompressible **Navier-Stokes equations** on a staggered (MAC) grid, written in C++. Each time step handles the terms of the equations one at a time: advection, external forces, viscosity and a pressure projection that makes the fluid incompressible. Colored ink is advected along the fluid to visualize the flow. The domain is fixed and solid on all four sides.
